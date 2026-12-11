@@ -1,4 +1,4 @@
-"""Guardrails package — input/output safety for Finnie."""
+"""Guardrails package — input/output safety for Finora."""
 
 from src.guardrails.input_guard import InputGuardResult, check_input
 from src.guardrails.output_guard import OutputGuardResult, scrub_output

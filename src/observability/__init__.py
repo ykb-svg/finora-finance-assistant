@@ -1,4 +1,4 @@
-"""src/observability — Cost, performance, and traffic instrumentation for Finnie.
+"""src/observability — Cost, performance, and traffic instrumentation for Finora.
 
 TODOs:
 - token_counter: tiktoken-based pre-flight estimation

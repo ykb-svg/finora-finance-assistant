@@ -1,5 +1,5 @@
-"""src/api — FastAPI backend for Finnie.
+"""src/api — FastAPI backend for Finora.
 
-Exposes Finnie's chat + portfolio analysis as REST endpoints.
+Exposes Finora's chat + portfolio analysis as REST endpoints.
 Streamlit becomes a client of this API, not a direct caller of the graph.
 """
