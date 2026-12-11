@@ -1,6 +1,6 @@
-# Finnie configuration
+# Finora configuration
 app:
-  name: "AI Finance Assistant"
+  name: "Finora Finance Assistant"
   version: "0.0.1"
 
 llm:
@@ -9,7 +9,7 @@ llm:
   embedding_model: "text-embedding-3-small"
 
 rag:
-  collection_name: "finnie_kb"
+  collection_name: "finora_kb"
   persist_dir: "./chroma_db"
   chunk_size: 1000
   chunk_overlap: 200
@@ -24,5 +24,5 @@ new:
   max_results: 5
 
 langsmith:
-  project: "finnie-ai-finance-assistant"
+  project: "finora-finance-assistant"
   enabled: true
